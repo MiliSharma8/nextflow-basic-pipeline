@@ -1,0 +1,101 @@
+Feb-10 02:34:04.997 [main] DEBUG nextflow.cli.Launcher - $> nextflow run main.nf
+Feb-10 02:34:05.188 [main] DEBUG nextflow.cli.CmdRun - N E X T F L O W  ~  version 25.10.3
+Feb-10 02:34:05.276 [main] DEBUG nextflow.plugin.PluginsFacade - Setting up plugin manager > mode=prod; embedded=false; plugins-dir=/home/sharm/.nextflow/plugins; core-plugins: nf-amazon@3.4.3,nf-azure@1.20.2,nf-cloudcache@0.5.0,nf-codecommit@0.5.0,nf-console@1.3.0,nf-google@1.23.4,nf-k8s@1.2.2,nf-tower@1.17.4,nf-wave@1.16.1
+Feb-10 02:34:05.337 [main] INFO  o.pf4j.DefaultPluginStatusProvider - Enabled plugins: []
+Feb-10 02:34:05.343 [main] INFO  o.pf4j.DefaultPluginStatusProvider - Disabled plugins: []
+Feb-10 02:34:05.350 [main] INFO  org.pf4j.DefaultPluginManager - PF4J version 3.12.0 in 'deployment' mode
+Feb-10 02:34:05.403 [main] DEBUG nextflow.util.RetryConfig - Missing nextflow session - using default retry config
+Feb-10 02:34:05.739 [main] INFO  org.pf4j.AbstractPluginManager - No plugins
+Feb-10 02:34:05.806 [main] DEBUG nextflow.config.ConfigBuilder - Found config local: /mnt/c/Users/sharm/NF-PIPELINE/nextflow.config
+Feb-10 02:34:05.817 [main] DEBUG nextflow.config.ConfigBuilder - Parsing config file: /mnt/c/Users/sharm/NF-PIPELINE/nextflow.config
+Feb-10 02:34:05.901 [main] DEBUG nextflow.config.ConfigBuilder - Applying config profile: `standard`
+Feb-10 02:34:06.707 [main] DEBUG nextflow.plugin.PluginsFacade - Plugins default=[]
+Feb-10 02:34:06.708 [main] DEBUG nextflow.plugin.PluginsFacade - Plugins resolved requirement=[]
+Feb-10 02:34:06.752 [main] DEBUG n.secret.LocalSecretsProvider - Secrets store: /home/sharm/.nextflow/secrets/store.json
+Feb-10 02:34:06.768 [main] DEBUG nextflow.secret.SecretsLoader - Discovered secrets providers: [nextflow.secret.LocalSecretsProvider@6f231ced] - activable => nextflow.secret.LocalSecretsProvider@6f231ced
+Feb-10 02:34:06.838 [main] DEBUG nextflow.cli.CmdRun - Applied DSL=2 by global default
+Feb-10 02:34:06.870 [main] DEBUG nextflow.cli.CmdRun - Launching `main.nf` [cheesy_meucci] DSL2 - revision: 332b5be171
+Feb-10 02:34:06.964 [main] DEBUG nextflow.Session - Session UUID: b962f940-bf08-4b94-b909-f917df5d3705
+Feb-10 02:34:06.965 [main] DEBUG nextflow.Session - Run name: cheesy_meucci
+Feb-10 02:34:06.966 [main] DEBUG nextflow.Session - Executor pool size: 12
+Feb-10 02:34:06.985 [main] DEBUG nextflow.file.FilePorter - File porter settings maxRetries=3; maxTransfers=50; pollTimeout=null
+Feb-10 02:34:06.995 [main] DEBUG nextflow.util.ThreadPoolBuilder - Creating thread pool 'FileTransfer' minSize=10; maxSize=36; workQueue=LinkedBlockingQueue[-1]; allowCoreThreadTimeout=false
+Feb-10 02:34:07.018 [main] DEBUG nextflow.cli.CmdRun - 
+  Version: 25.10.3 build 10983
+  Created: 22-01-2026 15:34 UTC 
+  System: Linux 6.6.87.2-microsoft-standard-WSL2
+  Runtime: Groovy 4.0.28 on OpenJDK 64-Bit Server VM 25.0.1-internal-adhoc.conda.src
+  Encoding: UTF-8 (UTF-8)
+  Process: 539@Mili [127.0.1.1]
+  CPUs: 12 - Mem: 3.7 GB (542.1 MB) - Swap: 1 GB (1 GB)
+Feb-10 02:34:07.118 [main] DEBUG nextflow.Session - Work-dir: /mnt/c/Users/sharm/NF-PIPELINE/work [v9fs]
+Feb-10 02:34:07.120 [main] DEBUG nextflow.Session - Script base path does not exist or is not a directory: /mnt/c/Users/sharm/NF-PIPELINE/bin
+Feb-10 02:34:07.137 [main] DEBUG nextflow.executor.ExecutorFactory - Extension executors providers=[]
+Feb-10 02:34:07.157 [main] DEBUG nextflow.Session - Observer factory (v2): LinObserverFactory
+Feb-10 02:34:07.165 [main] DEBUG nextflow.Session - Observer factory (v2): DefaultObserverFactory
+Feb-10 02:34:07.254 [main] DEBUG nextflow.cache.CacheFactory - Using Nextflow cache factory: nextflow.cache.DefaultCacheFactory
+Feb-10 02:34:07.285 [main] DEBUG nextflow.util.CustomThreadPool - Creating default thread pool > poolSize: 13; maxThreads: 1000
+Feb-10 02:34:07.549 [main] DEBUG nextflow.Session - Session start
+Feb-10 02:34:07.752 [main] DEBUG nextflow.script.ScriptRunner - > Launching execution
+Feb-10 02:34:08.243 [main] DEBUG nextflow.script.ScriptRunner - Parsed script files:
+  Script_f9bad78f0d6b6783: /mnt/c/Users/sharm/NF-PIPELINE/main.nf
+  Script_d4b3a29e38441ec9: /mnt/c/Users/sharm/NF-PIPELINE/workflows/variant_calling.nf
+Feb-10 02:34:08.247 [main] DEBUG nextflow.Session - Session aborted -- Cause: Missing process or function FASTQC()
+Feb-10 02:34:08.291 [main] DEBUG nextflow.Session - The following nodes are still active:
+  [operator] flatMap
+
+Feb-10 02:34:08.310 [main] DEBUG n.trace.WorkflowStatsObserver - Workflow completed > WorkflowStats[succeededCount=0; failedCount=0; ignoredCount=0; cachedCount=0; pendingCount=0; submittedCount=0; runningCount=0; retriesCount=0; abortedCount=0; succeedDuration=0ms; failedDuration=0ms; cachedDuration=0ms;loadCpus=0; loadMemory=0; peakRunning=0; peakCpus=0; peakMemory=0; ]
+Feb-10 02:34:08.372 [main] ERROR nextflow.cli.Launcher - @unknown
+nextflow.exception.MissingProcessException: Missing process or function FASTQC()
+	at nextflow.script.WorkflowDef.run(WorkflowDef.groovy:192)
+	at nextflow.script.BindableDef.invoke_a(BindableDef.groovy:51)
+	at nextflow.script.ComponentDef.invoke_o(ComponentDef.groovy:40)
+	at nextflow.script.WorkflowBinding.invokeMethod(WorkflowBinding.groovy:105)
+	at org.codehaus.groovy.runtime.InvokerHelper.invokePogoMethod(InvokerHelper.java:651)
+	at org.codehaus.groovy.runtime.InvokerHelper.invokeMethod(InvokerHelper.java:628)
+	at org.codehaus.groovy.runtime.metaclass.ClosureMetaClass.invokeOnDelegationObjects(ClosureMetaClass.java:392)
+	at org.codehaus.groovy.runtime.metaclass.ClosureMetaClass.invokeMethod(ClosureMetaClass.java:331)
+	at groovy.lang.MetaClassImpl.invokeMethod(MetaClassImpl.java:1007)
+	at org.codehaus.groovy.vmplugin.v8.IndyInterface.fromCache(IndyInterface.java:321)
+	at Script_f9bad78f0d6b6783$_runScript_closure1$_closure2.doCall(Script_f9bad78f0d6b6783:4)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at org.codehaus.groovy.reflection.CachedMethod.invoke(CachedMethod.java:343)
+	at groovy.lang.MetaMethod.doMethodInvoke(MetaMethod.java:328)
+	at org.codehaus.groovy.runtime.metaclass.ClosureMetaClass.invokeMethod(ClosureMetaClass.java:280)
+	at groovy.lang.MetaClassImpl.invokeMethod(MetaClassImpl.java:1007)
+	at groovy.lang.Closure.call(Closure.java:433)
+	at groovy.lang.Closure.call(Closure.java:412)
+	at nextflow.script.WorkflowDef.run0(WorkflowDef.groovy:205)
+	at nextflow.script.WorkflowDef.run(WorkflowDef.groovy:189)
+	at nextflow.script.BindableDef.invoke_a(BindableDef.groovy:51)
+	at nextflow.script.BaseScript.run0(BaseScript.groovy:249)
+	at nextflow.script.BaseScript.run(BaseScript.groovy:260)
+	at nextflow.script.parser.v1.ScriptLoaderV1.runScript(ScriptLoaderV1.groovy:246)
+	at nextflow.script.parser.v1.ScriptLoaderV1.runScript(ScriptLoaderV1.groovy)
+	at nextflow.script.ScriptRunner.run(ScriptRunner.groovy:246)
+	at nextflow.script.ScriptRunner.execute(ScriptRunner.groovy:139)
+	at nextflow.cli.CmdRun.run(CmdRun.groovy:429)
+	at nextflow.cli.Launcher.run(Launcher.groovy:515)
+	at nextflow.cli.Launcher.main(Launcher.groovy:675)
+Caused by: groovy.lang.MissingMethodException: No signature of method: nextflow.script.WorkflowBinding.FASTQC() is applicable for argument types: () values: []
+Possible solutions: wait()
+	at nextflow.script.WorkflowBinding.invokeMethod(WorkflowBinding.groovy:113)
+	at org.codehaus.groovy.runtime.InvokerHelper.invokePogoMethod(InvokerHelper.java:651)
+	at org.codehaus.groovy.runtime.InvokerHelper.invokeMethod(InvokerHelper.java:628)
+	at org.codehaus.groovy.runtime.metaclass.ClosureMetaClass.invokeOnDelegationObjects(ClosureMetaClass.java:392)
+	at org.codehaus.groovy.runtime.metaclass.ClosureMetaClass.invokeMethod(ClosureMetaClass.java:331)
+	at groovy.lang.MetaClassImpl.invokeMethod(MetaClassImpl.java:1007)
+	at org.codehaus.groovy.vmplugin.v8.IndyInterface.fromCache(IndyInterface.java:321)
+	at Script_d4b3a29e38441ec9$_runScript_closure1$_closure2.doCall(Script_d4b3a29e38441ec9:6)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at org.codehaus.groovy.reflection.CachedMethod.invoke(CachedMethod.java:343)
+	at groovy.lang.MetaMethod.doMethodInvoke(MetaMethod.java:328)
+	at org.codehaus.groovy.runtime.metaclass.ClosureMetaClass.invokeMethod(ClosureMetaClass.java:280)
+	at groovy.lang.MetaClassImpl.invokeMethod(MetaClassImpl.java:1007)
+	at groovy.lang.Closure.call(Closure.java:433)
+	at groovy.lang.Closure.call(Closure.java:412)
+	at nextflow.script.WorkflowDef.run0(WorkflowDef.groovy:205)
+	at nextflow.script.WorkflowDef.run(WorkflowDef.groovy:189)
+	... 30 common frames omitted

@@ -1,0 +1,119 @@
+Feb-10 02:46:24.069 [main] DEBUG nextflow.cli.Launcher - $> nextflow run main.nf
+Feb-10 02:46:23.624 [main] DEBUG nextflow.cli.CmdRun - N E X T F L O W  ~  version 25.10.3
+Feb-10 02:46:23.670 [main] DEBUG nextflow.plugin.PluginsFacade - Setting up plugin manager > mode=prod; embedded=false; plugins-dir=/home/sharm/.nextflow/plugins; core-plugins: nf-amazon@3.4.3,nf-azure@1.20.2,nf-cloudcache@0.5.0,nf-codecommit@0.5.0,nf-console@1.3.0,nf-google@1.23.4,nf-k8s@1.2.2,nf-tower@1.17.4,nf-wave@1.16.1
+Feb-10 02:46:23.722 [main] INFO  o.pf4j.DefaultPluginStatusProvider - Enabled plugins: []
+Feb-10 02:46:23.728 [main] INFO  o.pf4j.DefaultPluginStatusProvider - Disabled plugins: []
+Feb-10 02:46:23.733 [main] INFO  org.pf4j.DefaultPluginManager - PF4J version 3.12.0 in 'deployment' mode
+Feb-10 02:46:23.777 [main] DEBUG nextflow.util.RetryConfig - Missing nextflow session - using default retry config
+Feb-10 02:46:24.226 [main] INFO  org.pf4j.AbstractPluginManager - No plugins
+Feb-10 02:46:24.275 [main] DEBUG nextflow.config.ConfigBuilder - Found config local: /mnt/c/Users/sharm/NF-PIPELINE/nextflow.config
+Feb-10 02:46:24.280 [main] DEBUG nextflow.config.ConfigBuilder - Parsing config file: /mnt/c/Users/sharm/NF-PIPELINE/nextflow.config
+Feb-10 02:46:24.336 [main] DEBUG nextflow.config.ConfigBuilder - Applying config profile: `standard`
+Feb-10 02:46:25.427 [main] DEBUG nextflow.plugin.PluginsFacade - Plugins default=[]
+Feb-10 02:46:25.429 [main] DEBUG nextflow.plugin.PluginsFacade - Plugins resolved requirement=[]
+Feb-10 02:46:25.481 [main] DEBUG n.secret.LocalSecretsProvider - Secrets store: /home/sharm/.nextflow/secrets/store.json
+Feb-10 02:46:25.488 [main] DEBUG nextflow.secret.SecretsLoader - Discovered secrets providers: [nextflow.secret.LocalSecretsProvider@4c5228e7] - activable => nextflow.secret.LocalSecretsProvider@4c5228e7
+Feb-10 02:46:25.515 [main] DEBUG nextflow.cli.CmdRun - Applied DSL=2 by global default
+Feb-10 02:46:25.547 [main] DEBUG nextflow.cli.CmdRun - Launching `main.nf` [kickass_heisenberg] DSL2 - revision: 332b5be171
+Feb-10 02:46:25.676 [main] DEBUG nextflow.Session - Session UUID: 6ad93fc5-30e3-4014-a65a-999993455e32
+Feb-10 02:46:25.678 [main] DEBUG nextflow.Session - Run name: kickass_heisenberg
+Feb-10 02:46:25.679 [main] DEBUG nextflow.Session - Executor pool size: 12
+Feb-10 02:46:25.695 [main] DEBUG nextflow.file.FilePorter - File porter settings maxRetries=3; maxTransfers=50; pollTimeout=null
+Feb-10 02:46:25.704 [main] DEBUG nextflow.util.ThreadPoolBuilder - Creating thread pool 'FileTransfer' minSize=10; maxSize=36; workQueue=LinkedBlockingQueue[-1]; allowCoreThreadTimeout=false
+Feb-10 02:46:25.755 [main] DEBUG nextflow.cli.CmdRun - 
+  Version: 25.10.3 build 10983
+  Created: 22-01-2026 15:34 UTC 
+  System: Linux 6.6.87.2-microsoft-standard-WSL2
+  Runtime: Groovy 4.0.28 on OpenJDK 64-Bit Server VM 25.0.1-internal-adhoc.conda.src
+  Encoding: UTF-8 (UTF-8)
+  Process: 989@Mili [127.0.1.1]
+  CPUs: 12 - Mem: 3.7 GB (2.9 GB) - Swap: 1 GB (1 GB)
+Feb-10 02:46:25.855 [main] DEBUG nextflow.Session - Work-dir: /mnt/c/Users/sharm/NF-PIPELINE/work [v9fs]
+Feb-10 02:46:25.857 [main] DEBUG nextflow.Session - Script base path does not exist or is not a directory: /mnt/c/Users/sharm/NF-PIPELINE/bin
+Feb-10 02:46:25.888 [main] DEBUG nextflow.executor.ExecutorFactory - Extension executors providers=[]
+Feb-10 02:46:25.908 [main] DEBUG nextflow.Session - Observer factory (v2): LinObserverFactory
+Feb-10 02:46:25.914 [main] DEBUG nextflow.Session - Observer factory (v2): DefaultObserverFactory
+Feb-10 02:46:26.026 [main] DEBUG nextflow.cache.CacheFactory - Using Nextflow cache factory: nextflow.cache.DefaultCacheFactory
+Feb-10 02:46:26.078 [main] DEBUG nextflow.util.CustomThreadPool - Creating default thread pool > poolSize: 13; maxThreads: 1000
+Feb-10 02:46:26.340 [main] DEBUG nextflow.Session - Session start
+Feb-10 02:46:26.599 [main] DEBUG nextflow.script.ScriptRunner - > Launching execution
+Feb-10 02:46:27.763 [main] DEBUG nextflow.executor.ExecutorFactory - << taskConfig executor: null
+Feb-10 02:46:27.764 [main] DEBUG nextflow.executor.ExecutorFactory - >> processorType: 'local'
+Feb-10 02:46:27.793 [main] DEBUG nextflow.executor.Executor - [warm up] executor > local
+Feb-10 02:46:27.819 [main] DEBUG n.processor.LocalPollingMonitor - Creating local task monitor for executor 'local' > cpus=12; memory=3.7 GB; capacity=12; pollInterval=100ms; dumpInterval=5m
+Feb-10 02:46:27.826 [main] DEBUG n.processor.TaskPollingMonitor - >>> barrier register (monitor: local)
+Feb-10 02:46:27.875 [main] DEBUG nextflow.processor.TaskProcessor - Creating process 'VARIANT_CALLING_WORKFLOW:FASTQC': maxForks=0; fair=false; array=0
+Feb-10 02:46:27.997 [main] DEBUG nextflow.executor.ExecutorFactory - << taskConfig executor: null
+Feb-10 02:46:27.998 [main] DEBUG nextflow.executor.ExecutorFactory - >> processorType: 'local'
+Feb-10 02:46:28.001 [main] DEBUG nextflow.processor.TaskProcessor - Creating process 'VARIANT_CALLING_WORKFLOW:TRIMMING': maxForks=0; fair=false; array=0
+Feb-10 02:46:28.007 [main] DEBUG nextflow.script.BindableDef - Bindable invocations=[VARIANT_CALLING_WORKFLOW:FASTQC]
+Feb-10 02:46:28.028 [main] DEBUG nextflow.script.ScriptRunner - Parsed script files:
+  Script_3a72f336b5b57d6e: /mnt/c/Users/sharm/NF-PIPELINE/modules/variant_calling.nf
+  Script_1149733c9ab9a613: /mnt/c/Users/sharm/NF-PIPELINE/modules/variant_filtering.nf
+  Script_b1d5cddeb549b8ea: /mnt/c/Users/sharm/NF-PIPELINE/modules/fastqc.nf
+  Script_946af27fc9c0603c: /mnt/c/Users/sharm/NF-PIPELINE/modules/sam_to_bam.nf
+  Script_f9bad78f0d6b6783: /mnt/c/Users/sharm/NF-PIPELINE/main.nf
+  Script_026a532aefa06ab1: /mnt/c/Users/sharm/NF-PIPELINE/workflows/variant_calling.nf
+  Script_630901b0f9f2143a: /mnt/c/Users/sharm/NF-PIPELINE/modules/alignment.nf
+  Script_71fdac4f140ea1f3: /mnt/c/Users/sharm/NF-PIPELINE/modules/trimming.nf
+  Script_afa01ff3cd75a9bb: /mnt/c/Users/sharm/NF-PIPELINE/modules/sort_bam.nf
+Feb-10 02:46:28.030 [main] DEBUG nextflow.Session - Session aborted -- Cause: Process 'FASTQC' has been already used -- If you need to reuse the same component, include it with a different name or include it in a different workflow context
+Feb-10 02:46:28.039 [Task monitor] DEBUG n.processor.TaskPollingMonitor - <<< barrier arrives (monitor: local) - terminating tasks monitor poll loop
+Feb-10 02:46:28.062 [main] DEBUG nextflow.Session - The following nodes are still active:
+  [operator] flatMap
+  [operator] map
+  [operator] map
+
+Feb-10 02:46:28.087 [main] DEBUG n.trace.WorkflowStatsObserver - Workflow completed > WorkflowStats[succeededCount=0; failedCount=0; ignoredCount=0; cachedCount=0; pendingCount=0; submittedCount=0; runningCount=0; retriesCount=0; abortedCount=0; succeedDuration=0ms; failedDuration=0ms; cachedDuration=0ms;loadCpus=0; loadMemory=0; peakRunning=0; peakCpus=0; peakMemory=0; ]
+Feb-10 02:46:28.230 [main] ERROR nextflow.cli.Launcher - @unknown
+nextflow.exception.DuplicateProcessInvocation: Process 'FASTQC' has been already used -- If you need to reuse the same component, include it with a different name or include it in a different workflow context
+	at nextflow.script.BindableDef.invoke_a(BindableDef.groovy:46)
+	at nextflow.script.ComponentDef.invoke_o(ComponentDef.groovy:40)
+	at nextflow.script.WorkflowBinding.invokeMethod(WorkflowBinding.groovy:105)
+	at org.codehaus.groovy.runtime.InvokerHelper.invokePogoMethod(InvokerHelper.java:651)
+	at org.codehaus.groovy.runtime.InvokerHelper.invokeMethod(InvokerHelper.java:628)
+	at org.codehaus.groovy.runtime.metaclass.ClosureMetaClass.invokeOnDelegationObjects(ClosureMetaClass.java:392)
+	at org.codehaus.groovy.runtime.metaclass.ClosureMetaClass.invokeMethod(ClosureMetaClass.java:331)
+	at groovy.lang.MetaClassImpl.invokeMethod(MetaClassImpl.java:1007)
+	at org.codehaus.groovy.vmplugin.v8.IndyInterface.fromCache(IndyInterface.java:321)
+	at Script_026a532aefa06ab1$_runScript_closure1$_closure2.doCall(Script_026a532aefa06ab1:21)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at org.codehaus.groovy.reflection.CachedMethod.invoke(CachedMethod.java:343)
+	at groovy.lang.MetaMethod.doMethodInvoke(MetaMethod.java:328)
+	at org.codehaus.groovy.runtime.metaclass.ClosureMetaClass.invokeMethod(ClosureMetaClass.java:280)
+	at groovy.lang.MetaClassImpl.invokeMethod(MetaClassImpl.java:1007)
+	at groovy.lang.Closure.call(Closure.java:433)
+	at groovy.lang.Closure.call(Closure.java:412)
+	at nextflow.script.WorkflowDef.run0(WorkflowDef.groovy:205)
+	at nextflow.script.WorkflowDef.run(WorkflowDef.groovy:189)
+	at nextflow.script.BindableDef.invoke_a(BindableDef.groovy:51)
+	at nextflow.script.ComponentDef.invoke_o(ComponentDef.groovy:40)
+	at nextflow.script.WorkflowBinding.invokeMethod(WorkflowBinding.groovy:105)
+	at org.codehaus.groovy.runtime.InvokerHelper.invokePogoMethod(InvokerHelper.java:651)
+	at org.codehaus.groovy.runtime.InvokerHelper.invokeMethod(InvokerHelper.java:628)
+	at org.codehaus.groovy.runtime.metaclass.ClosureMetaClass.invokeOnDelegationObjects(ClosureMetaClass.java:392)
+	at org.codehaus.groovy.runtime.metaclass.ClosureMetaClass.invokeMethod(ClosureMetaClass.java:331)
+	at groovy.lang.MetaClassImpl.invokeMethod(MetaClassImpl.java:1007)
+	at org.codehaus.groovy.vmplugin.v8.IndyInterface.fromCache(IndyInterface.java:321)
+	at Script_f9bad78f0d6b6783$_runScript_closure1$_closure2.doCall(Script_f9bad78f0d6b6783:4)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at org.codehaus.groovy.reflection.CachedMethod.invoke(CachedMethod.java:343)
+	at groovy.lang.MetaMethod.doMethodInvoke(MetaMethod.java:328)
+	at org.codehaus.groovy.runtime.metaclass.ClosureMetaClass.invokeMethod(ClosureMetaClass.java:280)
+	at groovy.lang.MetaClassImpl.invokeMethod(MetaClassImpl.java:1007)
+	at groovy.lang.Closure.call(Closure.java:433)
+	at groovy.lang.Closure.call(Closure.java:412)
+	at nextflow.script.WorkflowDef.run0(WorkflowDef.groovy:205)
+	at nextflow.script.WorkflowDef.run(WorkflowDef.groovy:189)
+	at nextflow.script.BindableDef.invoke_a(BindableDef.groovy:51)
+	at nextflow.script.BaseScript.run0(BaseScript.groovy:249)
+	at nextflow.script.BaseScript.run(BaseScript.groovy:260)
+	at nextflow.script.parser.v1.ScriptLoaderV1.runScript(ScriptLoaderV1.groovy:246)
+	at nextflow.script.parser.v1.ScriptLoaderV1.runScript(ScriptLoaderV1.groovy)
+	at nextflow.script.ScriptRunner.run(ScriptRunner.groovy:246)
+	at nextflow.script.ScriptRunner.execute(ScriptRunner.groovy:139)
+	at nextflow.cli.CmdRun.run(CmdRun.groovy:429)
+	at nextflow.cli.Launcher.run(Launcher.groovy:515)
+	at nextflow.cli.Launcher.main(Launcher.groovy:675)
